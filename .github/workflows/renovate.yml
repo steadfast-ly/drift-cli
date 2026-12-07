@@ -63,7 +63,7 @@ jobs:
       # the same pin, for the same reason, as the drift server repo's copy;
       # Renovate's own github-actions group keeps it fresh from here.
       - name: Run Renovate
-        uses: renovatebot/github-action@37beffda261423addd537c33f2d126df7f6ffbab # v46.2.6
+        uses: renovatebot/github-action@0f8f1d776438c9c3eac685549bef128e74fc332d # v48.0.2
         with:
           token: ${{ steps.app-token.outputs.token }}
         env:
